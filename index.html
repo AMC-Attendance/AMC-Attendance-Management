@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#185FA5">
+  <title>AMC Attendance System</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; min-height: 100vh; display: grid; place-items: center; text-align: center; color: #185FA5; background: #f7f9fc; }
+    main { padding: 28px; }
+    a { display: inline-block; margin-top: 12px; padding: 12px 18px; border-radius: 8px; background: #185FA5; color: white; text-decoration: none; }
+  </style>
+  <script>
+    const appUrl = "https://script.google.com/macros/s/AKfycbzGdwjLl6k73zwSdAejzvSJqhKzkDJV_1vV7ZFle4FpA1Gdd4iNlEed2b47I4OgPnSegA/exec";
+    (async () => {
+      // Remove an older GitHub Pages service worker that may keep serving the iframe version.
+      try {
+        if ("serviceWorker" in navigator) {
+          const registrations = await navigator.serviceWorker.getRegistrations();
+          await Promise.all(registrations.map(registration => registration.unregister()));
+        }
+      } catch (error) {
+        // Continue to the app even if service-worker cleanup is unavailable.
+      }
+      window.location.replace(appUrl);
+    })();
+  </script>
+</head>
+<body>
+  <main>
+    <h2>AHMED MASUM &amp; CO.</h2>
+    <p>Opening AMC Attendance System…</p>
+    <p>If automatic redirection does not work, tap below.</p>
+    <a href="https://script.google.com/macros/s/AKfycbzGdwjLl6k73zwSdAejzvSJqhKzkDJV_1vV7ZFle4FpA1Gdd4iNlEed2b47I4OgPnSegA/exec">Open AMC Attendance</a>
+  </main>
+</body>
+</html>
